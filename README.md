@@ -23,7 +23,7 @@ npm install
 npm start
 ```
 
-Server runs at **http://localhost:8000**
+Server runs at **http://localhost:8080**
 
 On first start, `db.json` is auto-created and seeded with two users:
 
@@ -73,7 +73,7 @@ Content-Type: application/json
 1. Push this `api/` folder to a GitHub repo
 2. Go to [railway.app](https://railway.app) → **New Project → Deploy from GitHub**
 3. Select your repo — Railway auto-detects Node.js and runs `npm start`
-4. Copy the generated URL (e.g. `https://geolookup-api.up.railway.app`)
+4. Copy the generated URL (e.g. `https://geolookup-ip-intelligence-backend-production.up.railway.app/api`)
 5. Give that URL to the frontend as `VITE_API_BASE`
 
 > Every push to GitHub triggers an automatic redeploy.
